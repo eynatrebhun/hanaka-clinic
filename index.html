@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="קליניקת הנקה לאמהות אחרי לידה עם יועצת ההנקה טליה בן מזיא. מפגש קטן וחם, תשובות לכל השאלות ושני מפגשים נוספים ללא תשלום. מרכז קהילתי בית השחמט, נווה אביבים, תל אביב.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="קליניקת ההנקה של טליה בן מזיא">
+<meta property="og:description" content="ההנקה לא מסתדרת כמו שדמיינת? את ממש לא לבד. מפגש חם וקטן עם יועצת הנקה ועם עוד אמהות בדיוק בשלב שלך.">
+<meta property="og:image" content="images/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>קליניקת ההנקה של טליה</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Varela+Round&family=Assistant:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: one pale sky-blue scroll, centered 1080px column, soft white "cloud" blocks, low contrast; RTL. Single light look by choice. */
+:root {
+  --sky: #EEF7FD;        /* page ground */
+  --sky-deep: #D9EDF9;   /* bands / photo grounds */
+  --cloud: #FFFFFF;      /* cards */
+  --ink: #3A5870;        /* text */
+  --ink-soft: #6A8498;   /* secondary text */
+  --blush: #F7C6C0;      /* accent light */
+  --blush-deep: #E9958D; /* buttons */
+  --milk: #FFF6F2;       /* warm highlight */
+  --line: #E3EEF6;       /* soft borders */
+  --f-display: "Varela Round", "Assistant", system-ui, sans-serif;
+  --f-body: "Assistant", "Segoe UI", system-ui, sans-serif;
+  --r: 22px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+img { max-width: 100%; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--sky); color: var(--ink);
+  font-family: var(--f-body); font-size: 18px; line-height: 1.65;
+  direction: rtl; text-align: right;
+}
+.wrap {
+  max-width: 1080px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: var(--f-display); font-weight: 400; line-height: 1.25; text-wrap: balance; margin: 0; color: var(--ink); }
+h1 { font-size: clamp(2rem, 5.2vw, 3.2rem); }
+h2 { font-size: clamp(1.6rem, 3.6vw, 2.2rem); }
+p { margin: 0; }
+section { padding-block: clamp(44px, 7vw, 80px); }
+.eyebrow {
+  display: inline-block; font-weight: 700; font-size: .9rem; letter-spacing: .02em;
+  color: #C9776F; background: var(--milk); border-radius: 999px; padding: 4px 14px;
+}
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; border: 0; cursor: pointer;
+  font-family: var(--f-body); font-weight: 800; font-size: 1.1rem; text-decoration: none;
+  background: var(--blush-deep); color: #fff; padding: 14px 28px; border-radius: 999px;
+  box-shadow: 0 4px 0 #E2B3AD; transition: transform .15s, box-shadow .15s;
+}
+.btn:hover { transform: translateY(2px); box-shadow: 0 2px 0 #E2B3AD; }
+.btn:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--ink-soft); outline-offset: 3px; }
+.btn.ghost { background: var(--cloud); color: var(--ink); box-shadow: 0 4px 0 var(--sky-deep); }
+.fill { background: #FFF4CC; color: #7A6418; border-radius: 6px; padding: 0 6px; font-weight: 700; }
+
+/* HERO */
+.hero { padding-block: 28px 56px; }
+.hero-photo { aspect-ratio: 16 / 9; max-width: 100%; background: var(--sky-deep); position: relative; border-radius: var(--r); overflow: hidden; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo-slot { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: var(--ink-soft); font-weight: 600; }
+.photo-slot svg { width: min(46%, 300px); height: auto; }
+.photo-slot small { display: block; margin-top: 6px; font-size: .85rem; }
+.hero-card {
+  position: relative; margin: -70px auto 0; max-width: 820px;
+  background: var(--cloud); border-radius: var(--r); padding: clamp(24px, 4vw, 44px);
+  box-shadow: 0 14px 34px -22px rgba(58, 88, 112, .3);
+  display: grid; gap: 18px; text-align: center; justify-items: center;
+}
+.hero-card .lead { font-size: 1.2rem; color: var(--ink-soft); max-width: 58ch; }
+.hero-card .actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 6px; }
+
+/* PAIN */
+.pain h2, .pain .sub { text-align: center; }
+.pain .sub { color: var(--ink-soft); margin-top: 10px; }
+.bubbles { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 36px; }
+.bubble {
+  flex: 1 1 220px; max-width: 300px; min-width: 0;
+  background: var(--cloud); border-radius: var(--r) var(--r) 6px var(--r); padding: 22px 20px;
+  display: grid; gap: 10px; align-content: start;
+}
+.bubble .ic { width: 44px; height: 44px; border-radius: 50%; background: var(--milk); display: grid; place-items: center; }
+.bubble .ic svg { width: 24px; height: 24px; stroke: var(--blush-deep); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.bubble q { quotes: "״" "״"; font-family: var(--f-display); font-size: 1.12rem; }
+.bubble p { color: var(--ink-soft); font-size: 1rem; }
+.pain .bridge { margin: 40px auto 0; max-width: 760px; text-align: center; font-family: var(--f-display); font-size: clamp(1.3rem, 2.8vw, 1.7rem); }
+.pain .bridge mark { background: linear-gradient(transparent 62%, var(--blush) 62%); color: inherit; padding: 0 4px; }
+
+/* WHAT YOU GET */
+.band { background: var(--cloud); border-radius: 40px; padding: clamp(28px, 5vw, 56px); }
+.get-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.get-grid > * { min-width: 0; }
+.get-list { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
+.get-list li { display: grid; grid-template-columns: 32px 1fr; gap: 12px; align-items: start; }
+.get-list li::before {
+  content: ""; width: 26px; height: 26px; border-radius: 50%; margin-top: 3px;
+  background: var(--sky-deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233A5870' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
+.get-list b { display: block; }
+.get-list span { color: var(--ink-soft); font-size: 1rem; }
+.facts { background: var(--sky); border-radius: var(--r); padding: 26px; display: grid; gap: 18px; }
+.fact { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: center; }
+.fact .ic { width: 44px; height: 44px; border-radius: 14px; background: var(--cloud); display: grid; place-items: center; }
+.fact .ic svg { width: 22px; height: 22px; stroke: var(--ink); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.fact small { display: block; color: var(--ink-soft); font-size: .88rem; font-weight: 600; letter-spacing: .02em; }
+.fact strong { font-size: 1.1rem; font-weight: 700; }
+.price { font-family: var(--f-display); font-size: 2rem; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.price sup { font-size: 1.1rem; color: var(--blush-deep); }
+.note { background: var(--cloud); border-radius: 14px; padding: 12px 16px; font-size: .98rem; color: var(--ink); border: 1px dashed var(--blush); }
+.note b { color: #C9776F; }
+
+/* TALIA */
+.talia { display: grid; grid-template-columns: 300px 1fr; gap: 44px; align-items: center; }
+.talia > * { min-width: 0; }
+.talia-photo { aspect-ratio: 4 / 5; max-width: 100%; border-radius: 160px 160px var(--r) var(--r); background: var(--sky-deep); overflow: hidden; border: 8px solid var(--cloud); }
+.talia-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; display: block; }
+.talia-text { display: grid; gap: 16px; max-width: 62ch; }
+.creds { display: flex; flex-wrap: wrap; gap: 8px; }
+.creds span { background: var(--cloud); border-radius: 999px; padding: 4px 14px; font-weight: 600; font-size: .95rem; }
+
+/* DATES */
+.dates h2, .dates .sub { text-align: center; }
+.dates .sub { color: var(--ink-soft); margin-top: 10px; }
+.date-grid { display: grid; gap: 12px; margin: 36px auto 0; max-width: 680px; }
+.date-row {
+  background: var(--cloud); border-radius: 18px; padding: 14px 16px 14px 14px;
+  display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.date-row .when { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.date-row .cal { width: 52px; height: 52px; border-radius: 14px; background: var(--sky); display: grid; place-items: center; font-family: var(--f-display); font-size: 1.5rem; line-height: 1; font-variant-numeric: tabular-nums; flex: none; }
+.date-row .label { font-family: var(--f-display); font-size: 1.2rem; }
+.date-row .btn { font-size: 1rem; padding: 10px 26px; }
+.date-row.full { opacity: .65; }
+.date-row.full .btn { background: var(--ink-soft); box-shadow: none; pointer-events: none; }
+
+/* CONTACT */
+.contact { text-align: center; display: grid; gap: 14px; justify-items: center; }
+.contact .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 6px; }
+.contact .btn svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.phone { display: inline-flex; align-items: center; gap: 6px; background: var(--cloud); border-radius: 999px; padding: 6px 6px 6px 20px; font-weight: 700; font-size: 1.15rem; direction: ltr; font-variant-numeric: tabular-nums; position: relative; }
+.phone > span { user-select: all; }
+.more-btn { width: 36px; height: 36px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-soft); cursor: pointer; display: grid; place-items: center; }
+.more-btn:hover, .more-btn[aria-expanded="true"] { background: var(--sky); }
+.more-btn svg { width: 20px; height: 20px; fill: currentColor; }
+.menu { position: absolute; top: calc(100% + 6px); right: 0; z-index: 5; background: var(--cloud); border-radius: 14px; padding: 6px; box-shadow: 0 12px 28px -12px rgba(58,88,112,.45); direction: rtl; min-width: 150px; }
+.menu button { font: inherit; font-size: 1rem; font-weight: 600; width: 100%; text-align: right; border: 0; background: transparent; color: var(--ink); padding: 8px 12px; border-radius: 10px; cursor: pointer; }
+.menu button:hover { background: var(--sky); }
+.contact .btn svg.ig-logo { width: 26px; height: 26px; stroke: none; }
+.ig span { direction: ltr; }
+.no-dates { background: var(--cloud); border-radius: var(--r); padding: 26px; text-align: center; color: var(--ink-soft); max-width: 520px; }
+
+/* Owner editor */
+.edit-toggle {
+  position: fixed; z-index: 20;
+  left: calc(16px + env(safe-area-inset-left, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  background: var(--ink); color: #fff; box-shadow: 0 6px 18px -6px rgba(58,88,112,.5);
+}
+.editor { margin: 28px auto 0; max-width: 760px; background: var(--cloud); border-radius: var(--r); padding: 24px; border: 2px dashed var(--blush); display: grid; gap: 16px; }
+.editor h3 { font-family: var(--f-display); font-size: 1.2rem; }
+.editor p { color: var(--ink-soft); font-size: .95rem; }
+.ed-row { display: grid; grid-template-columns: 170px 1fr auto; gap: 10px; align-items: end; padding: 12px; background: var(--sky); border-radius: 14px; }
+.ed-row > * { min-width: 0; }
+.ed-row label { display: grid; gap: 4px; font-size: .85rem; font-weight: 700; color: var(--ink-soft); }
+.ed-row input[type=date], .ed-row input[type=url] { font: inherit; font-size: 1rem; color: var(--ink); padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--cloud); width: 100%; direction: ltr; text-align: left; }
+.ed-row .chk { display: flex; align-items: center; gap: 6px; padding-bottom: 8px; white-space: nowrap; }
+.ed-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.ed-status { font-weight: 700; color: var(--ink-soft); }
+
+/* FAQ */
+.faq-list { display: grid; gap: 12px; margin-top: 28px; max-width: 820px; }
+details { background: var(--cloud); border-radius: 16px; padding: 16px 22px; }
+summary { cursor: pointer; font-weight: 700; font-size: 1.08rem; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-family: var(--f-display); font-size: 1.4rem; line-height: 1; color: var(--blush-deep); }
+details[open] summary::after { content: "–"; }
+details p { margin-top: 10px; color: var(--ink-soft); }
+
+/* FINAL + FOOTER */
+.final .box { background: var(--sky-deep); border-radius: 40px; padding: clamp(36px, 6vw, 64px) 24px; display: grid; gap: 16px; justify-items: center; text-align: center; }
+.final p { color: var(--ink-soft); max-width: 52ch; }
+footer { padding-block: 8px 48px; }
+.logo { display: grid; justify-items: center; gap: 2px; text-align: center; }
+.logo .name { font-family: var(--f-display); font-size: 1.3rem; color: var(--ink); }
+.logo .tag { font-size: .92rem; color: var(--ink-soft); letter-spacing: .04em; }
+.logo .dots { display: flex; gap: 6px; margin-bottom: 6px; }
+.logo .dots i { width: 10px; height: 10px; border-radius: 50%; display: block; }
+
+@media (max-width: 860px) {
+  .get-grid, .talia { grid-template-columns: 1fr; }
+  .talia-photo { width: 280px; margin: 0 auto; }
+}
+@media (max-width: 560px) {
+  .ed-row { grid-template-columns: 1fr; }
+  .date-card { flex-basis: 140px; }
+}
+@media (max-width: 420px) {
+  .hero-photo { aspect-ratio: 4 / 3; }
+  .hero-card { margin-top: -40px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-photo">
+      <img src="images/hero.jpg" alt="שתי אמהות מניקות את התינוקות שלהן ומשוחחות בקליניקה" width="1400" height="881">
+    </div>
+
+    <div class="hero-card">
+      <span class="eyebrow">קליניקת הנקה לאמהות אחרי לידה</span>
+      <h1>ההנקה לא מסתדרת כמו שדמיינת? את ממש לא לבד.</h1>
+      <p class="lead">מפגש חם וקטן עם יועצת הנקה ועם עוד אמהות בדיוק בשלב שלך. מביאים את התינוק, שואלים הכול, ויוצאים עם תשובות וביטחון.</p>
+      <div class="actions">
+        <a class="btn" href="#dates">לבחירת מועד והרשמה</a>
+        <a class="btn ghost" href="#what">מה מקבלים במפגש</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== PAIN ===================== -->
+<section class="pain">
+  <div class="wrap">
+    <h2>מכירה את המחשבות האלה?</h2>
+    <p class="sub">הימים הראשונים עם תינוק מלאים באהבה, וגם בהמון סימני שאלה.</p>
+
+    <div class="bubbles">
+      <div class="bubble">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></svg></div>
+        <q>יש לי כל כך הרבה שאלות</q>
+        <p>כמה זמן להניק? כל כמה זמן? מה נורמלי? מגיע לך מקום לשאול בלי לחשוש.</p>
+      </div>
+      <div class="bubble">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div>
+        <q>התינוק לא מתחבר טוב או לא יונק טוב</q>
+        <p>היצמדות, תנוחה, בכי בזמן ההנקה. הרבה פעמים שינוי קטן עושה הבדל גדול.</p>
+      </div>
+      <div class="bubble">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></div>
+        <q>למה כל כך כואב לי בהנקה?</q>
+        <p>כאב הוא סימן שמשהו צריך כיוון. נבין יחד מה קורה ומה אפשר לשנות.</p>
+      </div>
+      <div class="bubble">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M5 7h14l-2 13H7L5 7z"/><path d="M9 7a3 3 0 0 1 6 0"/><path d="M12 12v3"/></svg></div>
+        <q>איך אדע שהוא יונק טוב ועולה במשקל?</q>
+        <p>סימנים פשוטים שאפשר לראות בבית, ושקילה במקום שתרגיע אותך.</p>
+      </div>
+      <div class="bubble">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v4l-3 4v8a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-8l-3-4V3"/></svg></div>
+        <q>אני רוצה להתייעץ על שאיבה ותמ״ל</q>
+        <p>שאיבה, בקבוק, שילוב תמ״ל, חזרה לעבודה. נבנה יחד פתרון שמתאים לך ולמשפחה.</p>
+      </div>
+      <div class="bubble">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg></div>
+        <q>אני רק רוצה להרגיש בטוחה</q>
+        <p>לצאת מהמפגש בידיעה שאת עושה את זה נכון, ושיש לך למי לפנות.</p>
+      </div>
+      <div class="bubble">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 20c0-3 2.2-5 5-5s5 2 5 5M11 20c0-3 2.2-5 5-5s5 2 5 5"/></svg></div>
+        <q>זה קורה רק לי?</q>
+        <p>לא. בקליניקה תפגשי עוד אמהות שעוברות בדיוק את אותו הדבר. זה מרגיע לראות.</p>
+      </div>
+    </div>
+
+    <p class="bridge">אם התחברת למשהו אחד, <mark>קליניקת ההנקה היא בדיוק המקום שלך.</mark></p>
+  </div>
+</section>
+
+<!-- ===================== WHAT YOU GET ===================== -->
+<section id="what">
+  <div class="wrap">
+    <div class="band">
+      <div class="get-grid">
+        <div>
+          <span class="eyebrow">מה מקבלים בקליניקה</span>
+          <h2 style="margin-top:12px">מפגש אחד, הרבה שקט בלב</h2>
+          <ul class="get-list">
+            <li><div><b>ליווי אישי של יועצת הנקה</b><span>טליה עוברת בין האמהות, מסתכלת על ההנקה בפועל ונותנת הכוונה מותאמת.</span></div></li>
+            <li><div><b>תשובות לכל השאלות</b><span>היצמדות, כאבים, כמויות, עלייה במשקל, שאיבה ותמ״ל.</span></div></li>
+            <li><div><b>קבוצה קטנה של אמהות</b><span>מקום לשתף, לשמוע ולהבין שמה שאת מרגישה נורמלי לגמרי.</span></div></li>
+            <li><div><b>שקילת תינוק</b><span>כדי לראות בעיניים שהוא מקבל מספיק.</span></div></li>
+            <li><div><b>עוד 2 מפגשים בלי תשלום</b><span>אפשרות לחזור להתייעץ ולקבל ביטחון במשך שני מפגשים נוספים.</span></div></li>
+          </ul>
+        </div>
+
+        <div class="facts" aria-label="פרטי המפגש">
+          <div class="fact">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></div>
+            <div><small>מחיר למפגש</small><span class="price">150 ₪<sup>*</sup></span></div>
+          </div>
+          <div class="fact">
+            <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><small>משך המפגש</small><strong>3 שעות, 11:00–14:00</strong></div>
+          </div>
+          <div class="fact">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <div><small>מיקום</small><strong>מרכז קהילתי בית השחמט, רחוב טאגור 26, נווה אביבים, תל אביב</strong></div>
+          </div>
+          <div class="fact">
+            <div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M17 11h4M19 9v4"/></svg></div>
+            <div><small>למי מתאים</small><strong>אמהות עם תינוקות יונקים</strong></div>
+          </div>
+          <p class="note"><b>*</b> ואת מוזמנת להגיע לשני מפגשים נוספים, להמשך התייעצות וקבלת ביטחון, ללא תשלום. יש לשריין מקום מראש.</p>
+          <a class="btn" href="#dates" style="justify-self:start">לשריון מקום</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TALIA ===================== -->
+<section>
+  <div class="wrap talia">
+    <div class="talia-photo">
+      <img src="images/talia.jpg" alt="טליה בן מזיא, יועצת הנקה" width="520" height="792">
+    </div>
+    <div class="talia-text">
+      <span class="eyebrow" style="justify-self:start">מי מעבירה את הקליניקה</span>
+      <h2>נעים להכיר, טליה בן מזיא</h2>
+      <p>טליה היא יועצת הנקה שמלווה אמהות בתחילת הדרך. היא מאמינה שכל אמא יכולה למצוא את הדרך שמתאימה לה, בקצב שלה ובלי שיפוטיות. במפגשים שלה יש הרבה הקשבה, הרבה ידע מעשי, וגם הרבה צחוק.</p>
+      <div class="creds">
+        <span>יועצת הנקה</span>
+        <span>ליווי אמהות אחרי לידה</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DATES ===================== -->
+<section id="dates" class="dates">
+  <div class="wrap">
+    <h2>בחרי מועד והירשמי</h2>
+    <p class="sub">כל המפגשים בשעות 11:00–14:00. המקומות מוגבלים כדי שלכל אמא יהיה זמן אישי.</p>
+    <div class="date-grid" id="dateGrid" role="list"></div>
+
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section>
+  <div class="wrap">
+    <h2>שאלות שאמהות שואלות</h2>
+    <div class="faq-list">
+      <details><summary>אפשר להגיע עם התינוק?</summary><p>חובה! ההנקה קורית במפגש עצמו, וכך טליה יכולה לראות ולעזור בזמן אמת.</p></details>
+      <details><summary>מתי כדאי להגיע?</summary><p>כמה שיותר מוקדם. אפשר להגיע כבר בשבועות הראשונים אחרי הלידה, וגם כשהתינוק גדול יותר.</p></details>
+      <details><summary>מה עם שני המפגשים הנוספים?</summary><p>אחרי המפגש הראשון את מוזמנת לחזור לעוד שני מפגשים, להמשך התייעצות וקבלת ביטחון, ללא תשלום. רק צריך לשריין מקום מראש.</p></details>
+      <details><summary>מה אם אני מניקה חלקית או נותנת תמ״ל?</summary><p>את מוזמנת בדיוק כמו כולן. הקליניקה מיועדת לכל אמא מניקה, גם בהנקה חלקית.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FINAL + CONTACT ===================== -->
+<section class="final">
+  <div class="wrap">
+    <div class="box contact">
+      <h2>יש לך שאלה? נשמח לעזור</h2>
+      <p>אפשר לשלוח לנו הודעה בוואטסאפ, להתקשר, או לכתוב לנו באינסטגרם.</p>
+      <div class="phone">
+        <span id="phoneNum">052-3822065</span>
+        <button type="button" class="more-btn" id="phoneMore" aria-label="אפשרויות למספר הטלפון" aria-expanded="false" aria-controls="phoneMenu"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
+        <div class="menu" id="phoneMenu" hidden><button type="button" id="copyPhone">העתקת המספר</button></div>
+      </div>
+      <div class="links">
+        <a class="btn" href="https://wa.me/972523822065" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/></svg>הודעה בוואטסאפ</a>
+        <a class="btn ghost ig" href="https://www.instagram.com/chesscentertlv/" target="_blank" rel="noopener" aria-label="אינסטגרם chesscentertlv"><svg class="ig-logo" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igGrad" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igGrad)" stroke="none"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.3" cy="7.7" r="1.1" fill="#fff" stroke="none"/></svg><span>chesscentertlv</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap logo">
+    <span class="dots" aria-hidden="true"><i style="background:#9FD0EE"></i><i style="background:#F7C6C0"></i><i style="background:#BFE3C9"></i></span>
+    <span class="name">מרכז קהילתי בית השחמט</span>
+    <span class="tag">מרכז קהילה, תרבות וספורט</span>
+  </div>
+</footer>
+
+<script src="dates.js"></script>
+<script>
+(function () {
+  var days = ["ראשון","שני","שלישי","רביעי","חמישי","שישי","שבת"];
+  var months = ["ינואר","פברואר","מרץ","אפריל","מאי","יוני","יולי","אוגוסט","ספטמבר","אוקטובר","נובמבר","דצמבר"];
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var now = new Date();
+  var today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+
+  var grid = document.getElementById("dateGrid");
+  var list = (window.SESSIONS || []).filter(function (s) { return s && s.date && s.date >= today; })
+    .sort(function (a, b) { return a.date.localeCompare(b.date); });
+  if (!list.length) {
+    grid.innerHTML = '<p class="no-dates">מועדים חדשים יעלו בקרוב. שווה לחזור לכאן בעוד כמה ימים.</p>';
+  } else {
+    grid.innerHTML = list.map(function (s) {
+      var p = s.date.split("-").map(Number), d = p[2], m = p[1];
+      var dt = new Date(p[0], m - 1, d);
+      var href = /^https?:\/\//i.test(s.link || "") ? esc(s.link) : "#dates";
+      return '<div class="date-row' + (s.full ? " full" : "") + '" role="listitem">' +
+        '<div class="when"><span class="cal" aria-hidden="true">' + d + '</span>' +
+        '<span class="label">יום ' + days[dt.getDay()] + ', ' + d + ' ב' + months[m - 1] + '</span></div>' +
+        '<a class="btn" href="' + href + '" target="_blank" rel="noopener">' + (s.full ? "המפגש מלא" : "להרשמה") + '</a>' +
+        '</div>';
+    }).join("");
+  }
+
+  var moreBtn = document.getElementById("phoneMore");
+  var menu = document.getElementById("phoneMenu");
+  var copyBtn = document.getElementById("copyPhone");
+  function setMenu(open) { menu.hidden = !open; moreBtn.setAttribute("aria-expanded", open ? "true" : "false"); }
+  moreBtn.addEventListener("click", function (e) { e.stopPropagation(); setMenu(menu.hidden); });
+  document.addEventListener("click", function (e) { if (!menu.hidden && !menu.contains(e.target)) setMenu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+  copyBtn.addEventListener("click", function () {
+    var num = document.getElementById("phoneNum");
+    function done() { copyBtn.textContent = "הועתק!"; setTimeout(function () { copyBtn.textContent = "העתקת המספר"; setMenu(false); }, 1200); }
+    function fallback() { setMenu(false); var r = document.createRange(); r.selectNodeContents(num); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }
+    try { navigator.clipboard.writeText(num.textContent).then(done, fallback); } catch (e) { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
